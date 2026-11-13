@@ -111,6 +111,11 @@
       letter-spacing: .04em;
     }
     .part-intro { color: dimgray; font-size: 15px; margin: 4px 0 8px; }
+    /* Acknowledgements: logo + text side by side, stacked on phones */
+    .ack { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 18px 0 2rem; }
+    .ack p { margin: 0; }
+    .make-margin a.ack-logo { border-bottom: none; flex: 0 0 auto; line-height: 0; }
+    .ack-logo img { width: 220px; height: auto; display: block; }
     /* "coming up soon" on a part heading: right-aligned, level with the title */
     .part-title .pdf.soon { float: right; margin-top: 4px; margin-left: 12px; }
 
@@ -213,6 +218,7 @@
     html.dark .part-title { color: #dedbd4; border-bottom-color: #3a3a35; }
     html.dark .part-title .pnum { color: #918f88; }
     html.dark .part-intro, html.dark .ch-hint { color: #9d9b93; }
+    html.dark .ack-logo img { background: #fff; border-radius: 4px; padding: 6px 8px; }  /* logo has dark text on transparent */
     html.dark table.chapters td { border-bottom-color: #2c2c28; }
     html.dark td.ch-num { color: #918f88; }
 
@@ -232,6 +238,7 @@
       .make-margin { margin-left: 5%; margin-right: 5%; }
       h1 { font-size: 40px; line-height: 1.15; }
       h2 { font-size: 19px; }
+      .ack { flex-direction: column; align-items: flex-start; gap: 12px; }
       .section { font-size: 30px; margin-top: 8%; }
       .topmenu { margin-left: 0; }
       .topnav a { float: none; display: inline-block; padding: 10px 12px; font-size: 15px; }
@@ -403,6 +410,14 @@
       distributed under these same terms. Created and maintained by
       <a href="https://sepehr.assadi.info">Sepehr Assadi</a>, School of Computer Science, University of
       Waterloo.
+    </div>
+
+    <div class="section" id="acknowledgements"> Acknowledgements </div>
+
+    <div class="ack">
+      <p> This project was supported by the University of Waterloo Libraries&rsquo;
+      <a href="https://uwaterloo.ca/open-scholarship/staebler-insurance-oer-fellows-grant/funded-projects">Staebler Insurance OER Fellows Grant</a>. </p>
+      <a class="ack-logo" href="https://uwaterloo.ca/library/"><img src="uw-libraries-logo.png" alt="University of Waterloo Libraries logo" width="220" height="39"></a>
     </div>
 
   </div>
